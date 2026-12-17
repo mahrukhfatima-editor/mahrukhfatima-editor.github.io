@@ -1,25 +1,40 @@
-/* Edit this file, or use customize.html to create it without coding. */
+/* Mahrukh Fatima - portfolio details. Edit the text between quotes to change anything. */
 window.PORTFOLIO = {
-  name: 'Your Name', firstName: 'YOUR NAME', role: 'Developer & Creator',
-  intro: 'Introduce yourself in two sentences. Describe the work you do, the people you help and what you care about.',
-  location: 'Your city, country', email: '',
-  accent: '#ed2444', portrait: 'assets/portrait.svg', alternatePortrait: '',
-  links: {whatsapp:'',instagram:'',linkedin:'',github:''},
+  name: 'Mahrukh Fatima', firstName: 'MAHRUKH', role: 'Video Editor',
+  intro: 'I am a video editor who works on both short-form and long-form videos, from reels and ads to podcast clips and YouTube videos. I add motion graphics, captions and color grading to every edit.',
+  location: 'Lahore, Pakistan', email: '',
+  accent: '#ed2444', portrait: 'assets/portrait.png', alternatePortrait: '',
+  links: {
+    /* WhatsApp: write your number between the quotes with country code, no + or spaces.
+       Example for Pakistan: 'https://wa.me/923001234567'
+       The WhatsApp button stays hidden until you fill this in. */
+    whatsapp: '',
+    instagram: 'https://www.instagram.com/mah.rukh_fatima/',
+    linkedin: '', github: ''
+  },
   resume: '',
-  about: 'Tell your story here. Add your current work, education and the problems you enjoy solving. Keep every claim specific and true.',
+  about: 'I am a video editor with about six months of experience. In that time I have worked with 4 to 5 clients and edited reels, ads, podcast clips and YouTube-style videos. I use CapCut and Premiere Pro, and I also share video editing content on my own Instagram page.',
   services: [
-    {title:'Websites & Web Apps',detail:'Describe the websites and application work you offer.'},
-    {title:'SaaS Product Interfaces',detail:'Describe your actual product development scope.'},
-    {title:'Workflow Automation',detail:'Describe the workflows and integrations you can deliver.'}
+    {title:'Short-Form Editing',detail:'Reels and short ads edited for social media.'},
+    {title:'Long-Form Editing',detail:'Podcast and YouTube-style videos edited from start to finish.'},
+    {title:'Motion Graphics & Captions',detail:'Motion graphics, captions and color grading added to your videos.'}
   ],
   projects: [
-    {title:'FlowDesk',category:'Interactive Demo',description:'A browser-local task workspace. Sample product concept, not a client case study.',stack:['HTML','CSS','JavaScript'],features:['Create tasks','Filter priorities','Local browser storage'],demo:'demos/flowdesk.html',github:'',accent:'#6ee7b7'},
-    {title:'SignalKit',category:'Interactive Demo',description:'A local metadata and search-snippet drafting tool. No ranking or traffic results are claimed.',stack:['HTML','CSS','JavaScript'],features:['Live snippet preview','Metadata export','FAQ draft'],demo:'demos/signalkit.html',github:'',accent:'#ffc078'},
-    {title:'RelayFlow',category:'Interactive Demo',description:'Test sample events against an automation rule. No real messages or external actions are sent.',stack:['HTML','CSS','JavaScript'],features:['Choose triggers','Simulate rules','Export JSON'],demo:'demos/relayflow.html',github:'',accent:'#c4a4ff'}
+    {title:'Reel Edit',category:'Reel',description:'A short-form reel edit.',stack:['Reel','Portrait','32 sec'],features:[],video:'assets/videos/reel-edit.mp4',demo:'',github:'',accent:'#6ee7b7'},
+    {title:'Podcast Edit 1',category:'Podcast',description:'A vertical podcast clip edit.',stack:['Podcast','Vertical','31 sec'],features:[],video:'assets/videos/podcast-edit-1.mp4',demo:'',github:'',accent:'#ffc078'},
+    {title:'Podcast Edit 2',category:'Podcast',description:'A vertical podcast clip edit.',stack:['Podcast','Vertical','22 sec'],features:[],video:'assets/videos/podcast-edit-2.mp4',demo:'',github:'',accent:'#c4a4ff'},
+    {title:'Ad Edit 1',category:'Ad',description:'A short-form ad edit.',stack:['Ad','Vertical','51 sec'],features:[],video:'assets/videos/ad-edit-1.mp4',demo:'',github:'',accent:'#6ee7b7'},
+    {title:'Ad Edit 2',category:'Ad',description:'A short-form ad edit.',stack:['Ad','Vertical','29 sec'],features:[],video:'assets/videos/ad-edit-2.mp4',demo:'',github:'',accent:'#ffc078'},
+    {title:'Product Ad Edit',category:'Ad',description:'A product ad edit.',stack:['Product Ad','Vertical','47 sec'],features:[],video:'assets/videos/product-ad-edit.mp4',demo:'',github:'',accent:'#c4a4ff'},
+    {title:'YouTube Style Edit',category:'YouTube',description:'A long-form YouTube-style video edit.',stack:['YouTube','Landscape','2 min 45 sec'],features:[],video:'assets/videos/youtube-edit.mp4',demo:'',github:'',accent:'#6ee7b7'}
   ],
-  skills: ['Replace these with your actual skills','Your language','Your framework','Your tools'],
-  journey: [{title:'The Foundation',period:'Your dates',detail:'Add your education or first steps.'},{title:'The Work',period:'Your dates',detail:'Add a real project or role.'},{title:'The Next Chapter',period:'Present',detail:'Add your current focus.'}],
-  milestones: [{title:'Your milestone',organization:'Your organization',detail:'Replace this sample with a real achievement or remove it.'}],
-  education: [{school:'Your school or university',degree:'Your qualification',period:'Your dates'}],
+  skills: ['CapCut','Premiere Pro','Motion Graphics','Captions','Color Grading','Short-Form Editing','Long-Form Editing'],
+  journey: [
+    {title:'Started Editing',period:'About 6 months ago',detail:'Started working as a video editor.'},
+    {title:'Client Work',period:'Past 6 months',detail:'Worked with 4 to 5 clients on video edits.'},
+    {title:'My Own Content',period:'Ongoing',detail:'Sharing video editing content on my own Instagram page.'}
+  ],
+  milestones: [],
+  education: [],
   credentials: []
 };
