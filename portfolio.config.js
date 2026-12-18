@@ -25,8 +25,8 @@ window.PORTFOLIO = {
     {title:'Podcast Edit 2',category:'Podcast',description:'A vertical podcast clip edit.',stack:['Podcast','Vertical','22 sec'],features:[],video:'assets/videos/podcast-edit-2.mp4',demo:'',github:'',accent:'#c4a4ff'},
     {title:'Ad Edit 1',category:'Ad',description:'A short-form ad edit.',stack:['Ad','Vertical','51 sec'],features:[],video:'assets/videos/ad-edit-1.mp4',demo:'',github:'',accent:'#6ee7b7'},
     {title:'Ad Edit 2',category:'Ad',description:'A short-form ad edit.',stack:['Ad','Vertical','29 sec'],features:[],video:'assets/videos/ad-edit-2.mp4',demo:'',github:'',accent:'#ffc078'},
-    {title:'Product Ad Edit',category:'Ad',description:'A product ad edit.',stack:['Product Ad','Vertical','47 sec'],features:[],video:'assets/videos/product-ad-edit.mp4',demo:'',github:'',accent:'#c4a4ff'},
-    {title:'YouTube Style Edit',category:'YouTube',description:'A long-form YouTube-style video edit.',stack:['YouTube','Landscape','2 min 45 sec'],features:[],video:'assets/videos/youtube-edit.mp4',demo:'',github:'',accent:'#6ee7b7'}
+    {title:'YouTube Style Edit',category:'YouTube',description:'A long-form YouTube-style video edit.',stack:['YouTube','Landscape','2 min 45 sec'],features:[],video:'assets/videos/youtube-edit.mp4',demo:'',github:'',accent:'#6ee7b7'},
+    {title:'Caption Edit',category:'Captions',description:'A vertical video with captions added.',stack:['Captions','Vertical','17 sec'],features:[],video:'assets/videos/caption-edit.mp4',demo:'',github:'',accent:'#ffc078'}
   ],
   skills: ['CapCut','Premiere Pro','Motion Graphics','Captions','Color Grading','Short-Form Editing','Long-Form Editing'],
   journey: [
